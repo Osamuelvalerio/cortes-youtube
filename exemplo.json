@@ -1,0 +1,92 @@
+{
+  "video": "amostra.mp4",
+  "nome": "Exemplo",
+  "trechos": [
+    [
+      0.68,
+      15.4
+    ]
+  ],
+  "legendas": [
+    [
+      0,
+      10.25,
+      "T",
+      "E A PARTE DO PAI?"
+    ],
+    [
+      0.0,
+      1.12,
+      "L",
+      "Como é que uma mulher faz"
+    ],
+    [
+      1.12,
+      1.96,
+      "L",
+      "quando ela tem filhos?"
+    ],
+    [
+      1.96,
+      2.55,
+      "L",
+      "Ela vai cuidar?"
+    ],
+    [
+      2.55,
+      3.27,
+      "L",
+      "Quem é que cuida?"
+    ],
+    [
+      3.27,
+      4.09,
+      "L",
+      "Como é que é feito?"
+    ],
+    [
+      4.09,
+      6.1,
+      "L",
+      "Pra não ser sobrecarregada,"
+    ],
+    [
+      6.1,
+      8.17,
+      "L",
+      "se você considera uma sobrecarga,"
+    ],
+    [
+      8.17,
+      9.34,
+      "L",
+      "não tenha filhos."
+    ],
+    [
+      9.34,
+      9.96,
+      "L",
+      "Simples assim."
+    ],
+    [
+      9.96,
+      12.07,
+      "L",
+      "A mulher é livre pra ter ou não?"
+    ],
+    [
+      12.07,
+      12.88,
+      "L",
+      "Sim. E o homem?"
+    ],
+    [
+      12.88,
+      14.72,
+      "L",
+      "E o homem nessa relação fica onde?"
+    ]
+  ],
+  "narracao": "Quem cuida dos filhos quando a mãe está sobrecarregada?",
+  "cobrir_topo": true
+}
